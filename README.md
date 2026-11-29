@@ -1,1 +1,57 @@
 # Docker-II
+
+### Ejercicio 1
+
+- Crea una imagen de Docker basada en `php:8.0-apache` que copie el contenido de un archivo `index.html` en la carpeta `/var/www/html` del contenedor. El contenido del archivo será:
+
+```html
+<html>
+
+<body>
+
+    <h2>Hello World!</h2>
+
+</body>
+
+</html>
+```
+
+- Además, actualiza el SO e instala el editor de texto Nano.
+
+- Construye la imagen con `docker build` y asígnale el nombre `smr_apache`, mapeando el puerto `8087` local al puerto `80` del contenedor.
+
+- Ejecuta un contenedor basado en la imagen creada y verifica que puedes ver la web en el navegador al acceder al puerto `8087`.
+
+- Entra dentro del contenedor y comprueba que puedes editar el archivo `index.html` con Nano.
+
+---
+
+### Ejercicio 2
+
+- Crea una imagen basada en MySQL con `smr` como password de root.
+
+- Construye la imagen con el nombre `smr_mysql`.
+
+- Crea otra imagen basada en phpMyAdmin. Añade como parámetros:
+
+    - `PMA_ARBITRARY=1`
+    - `UPLOAD_LIMIT=64`
+
+- Construye esta segunda imagen con el nombre `smr_phpmyadmin`.
+
+- Crea una red Docker llamada `smr_red`.
+
+- Construye dos contenedores basados en las imágenes anteriores y conéctalos a la red recién creada. Los nombres serán `mysql_server` y `phpmyadmin`. Además, el contenedor phpMyAdmin mapeará el puerto local `22322` al `80` del contenedor.
+
+- Abre tu navegador y accede a [http://ip_maquina_virtual:22322](http://ip_maquina_virtual:22322). Comprueba que se carga la página de login de phpMyAdmin y que puedes acceder a ella (el nombre del servidor será el del contenedor de MySQL).
+
+- Inspecciona la red y comprueba que ambos contenedores están conectados a la misma.
+
+---
+
+### Ejercicio 3
+
+- Modifica el ejercicio anterior para hacer todo con Docker Compose.
+
+- Crea un volumen para persistir los datos de MySQL.
+

@@ -17,8 +17,9 @@
 ```
 
 - Además, actualiza el SO e instala el editor de texto Nano.
-
+![CAP1](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada.png)
 - Construye la imagen con `docker build` y asígnale el nombre `smr_apache`, mapeando el puerto `8087` local al puerto `80` del contenedor.
+![CAP2](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada.png)
 
 - Ejecuta un contenedor basado en la imagen creada y verifica que puedes ver la web en el navegador al acceder al puerto `8087`.
 

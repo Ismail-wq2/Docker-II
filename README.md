@@ -46,6 +46,7 @@
 ![CAP8](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(3).png)
 
 - Crea una red Docker llamada `smr_red`.
+
 ![CAP9](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(4).png)
 
 - Construye dos contenedores basados en las imágenes anteriores y conéctalos a la red recién creada. Los nombres serán `mysql_server` y `phpmyadmin`. Además, el contenedor phpMyAdmin mapeará el puerto local `22322` al `80` del contenedor.
@@ -65,3 +66,6 @@
 
 - Crea un volumen para persistir los datos de MySQL.
 
+![CAP13](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio3_Docker2/Imagen%20pegada.png)
+![CAP14](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio3_Docker2/Imagen%20pegada%20(2).png)
+![CAP15](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio3_Docker2/Imagen%20pegada%20(3).png)

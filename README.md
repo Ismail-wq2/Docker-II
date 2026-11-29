@@ -19,11 +19,14 @@
 - Además, actualiza el SO e instala el editor de texto Nano.
 ![CAP1](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada.png)
 - Construye la imagen con `docker build` y asígnale el nombre `smr_apache`, mapeando el puerto `8087` local al puerto `80` del contenedor.
-![CAP2](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada.png)
+![CAP2](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada%20(2).png)
 
 - Ejecuta un contenedor basado en la imagen creada y verifica que puedes ver la web en el navegador al acceder al puerto `8087`.
+![CAP3](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada%20(3).png)
+![CAP4](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada%20(4).png)
 
 - Entra dentro del contenedor y comprueba que puedes editar el archivo `index.html` con Nano.
+![CAP5](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio1_Docker2/Imagen%20pegada%20(5).png)
 
 ---
 

@@ -32,24 +32,30 @@
 
 ### Ejercicio 2
 
-- Crea una imagen basada en MySQL con `smr` como password de root.
-
-- Construye la imagen con el nombre `smr_mysql`.
+- Crea una imagen basada en MySQL con `smr` como password de root. Construye la imagen con el nombre `smr_mysql`.
+![CAP6](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada.png)
 
 - Crea otra imagen basada en phpMyAdmin. Añade como parámetros:
 
     - `PMA_ARBITRARY=1`
     - `UPLOAD_LIMIT=64`
+  
+![CAP7](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(2).png)
 
 - Construye esta segunda imagen con el nombre `smr_phpmyadmin`.
+![CAP8](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(3).png)
 
 - Crea una red Docker llamada `smr_red`.
+![CAP9](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(4).png)
 
 - Construye dos contenedores basados en las imágenes anteriores y conéctalos a la red recién creada. Los nombres serán `mysql_server` y `phpmyadmin`. Además, el contenedor phpMyAdmin mapeará el puerto local `22322` al `80` del contenedor.
+![CAP10](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(5).png)
 
 - Abre tu navegador y accede a [http://ip_maquina_virtual:22322](http://ip_maquina_virtual:22322). Comprueba que se carga la página de login de phpMyAdmin y que puedes acceder a ella (el nombre del servidor será el del contenedor de MySQL).
+![CAP11](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(6).png)
 
 - Inspecciona la red y comprueba que ambos contenedores están conectados a la misma.
+![CAP12](https://github.com/Ismail-wq2/Docker-II/blob/main/Ejercicio2_Docker2/Imagen%20pegada%20(7).png)
 
 ---
 
